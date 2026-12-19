@@ -8,7 +8,7 @@
 
         <div class = "topbar">
             <p>FrostOS</p>
-            <p> 19/12/2026 12:30 PM </p>
+            <p id="timeElement" Time </p>
         </div>
         <div class = "main">
             <img src ="icon.jpg" class="wreath">
@@ -20,6 +20,18 @@
         
         <div> <img src = "snow_on_pine.png" class="pine"> </div>
     </body>
+
+    <script>
+        function updateTime() {
+            var currentTime = new Date().toLocaleString();
+
+            var timeText = document.querySelector("#timeElement");
+
+            timeText.innerHTML = currentTime
+        }
+        setInterval(updateTime, 1000)
+        
+    </script>
 
 
 
