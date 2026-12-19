@@ -2,7 +2,13 @@ body {
     background-color: #FEFAEE;
 }
 
-
+.topbar{
+    display:flex;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+    background-color: rgba(0,0,0,0.25);
+    color:#FEFAEE
+}
 
 .pine {
     position: absolute;
