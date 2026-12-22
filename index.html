@@ -7,15 +7,24 @@
     <body>
 
         <div class = "topbar">
-            <p>FrostOS</p>
-            <p id="timeElement" Time </p>
+            <p style="cursor:pointer" id="startopen">FrostOS</p>
+            
         </div>
-        <div class = "main", id="window">
+
+        <div class = "main", id="start">
+
+            <div>
+                <p style="cursor:move" id="startheader">FrostOS</p>   <!--This drag handle shouldnt be invisible, either write something to give it content or give it size in css-->
+                <p style="cursor: pointer" id="startclose">Close</p>
+            </div>
+
             <img src ="icon.jpg" class="wreath">
+
             <div class = "content">
                 <h1>First WebOS</h1>
                 <h2>hello World!</h2>
             </div>
+
         </div>
         
         <div> <img src = "snow_on_pine.png" class="pine"> </div>
