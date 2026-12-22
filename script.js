@@ -12,7 +12,8 @@ setInterval(updateTime, 1000)
 
 //MAKE STUFF DRAGGABLE:-
 
-dragElement(document.getElementById("start"));
+dragElement(document.getElementById("start"))
+dragElement(document.getElementById("FirstApp"))
 
 function dragElement(element) {
     var initialX = 0;
@@ -64,17 +65,20 @@ function dragElement(element) {
     }
 }
 
-// open and close window
+// open and close 
 
 var startScreen = document.querySelector("#start")
 
-function closeWindow() {
-    startScreen.style.display = "none";
+//func to open and close stuff, passed as parameter to event listeners
+
+function closeWindow(el) {
+    el.style.display = "none";
 }
 
-function openWindow() {
-    startScreen.style.display = "flex";
+function openWindow(el) {
+    el.style.display = "flex";
 }
+
 
 //open and close buttons
 
@@ -89,3 +93,9 @@ startScreenClose.addEventListener("click", function() {
 startScreenOpen.addEventListener("click", function() {
     openWindow(startScreen);
 });
+
+var appWindow = document.querySelector("#FirstApp")
+
+var appWindowClose = document.querySelector("#AppClose")
+appWindowClose.addEventListener("click", () => closeWindow(appWindow));
+document.getElementById("AppIcon").addEventListener("click", () => openWindow(appWindow));
