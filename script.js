@@ -14,6 +14,7 @@ setInterval(updateTime, 1000)
 
 dragElement(document.getElementById("start"))
 dragElement(document.getElementById("FirstApp"))
+dragElement(document.getElementById("teeheader"))
 
 function dragElement(element) {
     var initialX = 0;
@@ -95,11 +96,13 @@ startScreenOpen.addEventListener("click", function() {
 });
 
 var appWindow = document.querySelector("#FirstApp")
-
 var appWindowClose = document.querySelector("#AppClose")
+
 appWindowClose.addEventListener("click", () => closeWindow(appWindow));
 document.getElementById("AppIcon").addEventListener("click", () => openWindow(appWindow));
 
-var terminalWindow = document.querySelector("#Terminal")
 
+var terminalWindow = document.querySelector("#Terminal")
+var appTerminalClose = document.querySelector("#terminalClose")
+appTerminalClose.addEventListener("click", () => closeWindow(terminalWindow));
 document.getElementById("terminalIcon").addEventListener("click", () => openWindow(terminalWindow));

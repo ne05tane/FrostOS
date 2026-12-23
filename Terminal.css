@@ -1,6 +1,9 @@
 #Terminal {
     display: none; 
     position: absolute;
+    border-radius: 10px;
+    width: 500px;
+    overflow: hidden;
 }
 
 .gradientCont {
@@ -10,7 +13,7 @@
 }
 
 .mainCont {
-    width: 1000px;
+    width: 100%;
     margin: 0 auto;
 }
 
