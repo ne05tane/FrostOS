@@ -1,6 +1,7 @@
 body {
     background-image: url("background.jpg");
     background-size: cover;
+    font-family: 'Pixelify Sans', sans-serif;
 }
 
 .topbar{
