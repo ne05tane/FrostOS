@@ -14,7 +14,7 @@ setInterval(updateTime, 1000)
 
 dragElement(document.getElementById("start"))
 dragElement(document.getElementById("FirstApp"))
-dragElement(document.getElementById("teeheader"))
+dragElement(document.getElementById("Terminal"))
 
 function dragElement(element) {
     var initialX = 0;
