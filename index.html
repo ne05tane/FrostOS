@@ -2,6 +2,7 @@
 <html lang="en">
     <head>
         <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="Terminal.css">
     </head>
 
     <body>
@@ -17,18 +18,37 @@
               <img src="hmm.jpg" id="AppIcon", width="30px", height="30px" style="cursor:pointer">
               <img src="notes_icon.jpg" id="NotesIcon", width="30px", height="30px" style="cursor:pointer">
               <img src="mail.jpg" id="MailIcon", width="30px", height="30px" style="cursor:pointer">
+              <img src="terminal.jpg" id="terminalIcon", width="30px", height="30px" style="cursor:pointer">
             </div>
 
             <div id="FirstApp">
+
                 <div id="Appheader" style="margin-left: 10px; cursor: move;">
                   <p>header</p>
                   <p id="AppClose" style="cursor: pointer;">Close</p>
                 </div>
 
-            <img src="something.jpg">
-            <p> teehee teehee </p>
+                <img src="something.jpg">
+                <p>teehee teehee</p>
 
+            
             </div>
+            
+            <div id="Terminal">
+                <div class="gradientCont">
+                    <div class="mainCont">
+                        <h2>Frost Terminal</h2>
+                        <h3>Greetings youngling! talk to me...</h3>
+                        <div class="terminalCont">
+                            <div id="terminalResultsCont"></div>
+                            <form>
+                                <input id="textInput" type="text" placeholder="Type your command here..." autocomplete="off">
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           
         </div>
         
 

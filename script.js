@@ -99,3 +99,7 @@ var appWindow = document.querySelector("#FirstApp")
 var appWindowClose = document.querySelector("#AppClose")
 appWindowClose.addEventListener("click", () => closeWindow(appWindow));
 document.getElementById("AppIcon").addEventListener("click", () => openWindow(appWindow));
+
+var terminalWindow = document.querySelector("#Terminal")
+
+document.getElementById("terminalIcon").addEventListener("click", () => openWindow(terminalWindow));
