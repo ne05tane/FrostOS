@@ -5,12 +5,12 @@
     width: 500px;
     top:150px;
     left:150px;
-    background-color: black;
+    background-color: #192b23;
     overflow: hidden;
 }
 
 #Terminalheader {
-    background: #C0C0C0;
+    background: #7b925e;
 }
 
 .mainCont {
@@ -25,7 +25,7 @@
     font-weight: 300;
     font-size: 48px;
     margin: 60px 0 0 0;
-    color: white;
+    color: #192b23;
     opacity: 0;
     animation: FadeAnimation 1s ease-in-out 0s forwards;
 }
@@ -39,6 +39,7 @@
     font-family: 'Roboto Mono', monospace;
     animation:
     slideDownAnimation 1s ease-in-out 1s forwards;
+    color: #fcf1db
 }
 
 .userEnteredText {
