@@ -14,6 +14,7 @@ setInterval(updateTime, 1000)
 
 dragElement(document.getElementById("start"))
 dragElement(document.getElementById("FirstApp"))
+dragElement(document.getElementById("Notes"))
 dragElement(document.getElementById("Terminal"))
 
 function dragElement(element) {
@@ -95,14 +96,23 @@ startScreenOpen.addEventListener("click", function() {
     openWindow(startScreen);
 });
 
+//apps
+
 var appWindow = document.querySelector("#FirstApp")
 var appWindowClose = document.querySelector("#AppClose")
 
 appWindowClose.addEventListener("click", () => closeWindow(appWindow));
 document.getElementById("AppIcon").addEventListener("click", () => openWindow(appWindow));
 
+var noteWindow = document.querySelector("#Notes")
+var appNoteClose = document.querySelector("#noteClose")
+
+appNoteClose.addEventListener("click", () => closeWindow(noteWindow));
+document.getElementById("NotesIcon").addEventListener("click", () => openWindow(noteWindow));
+
 
 var terminalWindow = document.querySelector("#Terminal")
 var appTerminalClose = document.querySelector("#terminalClose")
+
 appTerminalClose.addEventListener("click", () => closeWindow(terminalWindow));
 document.getElementById("terminalIcon").addEventListener("click", () => openWindow(terminalWindow));
