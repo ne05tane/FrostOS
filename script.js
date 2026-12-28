@@ -120,6 +120,7 @@ document.getElementById("terminalIcon").addEventListener("click", () => openWind
 
 const globe = document.querySelector("#globe");
 const button = document.querySelector("#shake");
+const message = document.querySelector("#message");   
 
 const messages = [
   "you are someone's favourite person to sit next to.",

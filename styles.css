@@ -45,7 +45,7 @@ body {
   80% { transform: translateX(0.4rem) rotate(2deg); }
 }
  
-.globe.shaking {
+.shaking {
   animation: shake 600ms ease;
 }
 
