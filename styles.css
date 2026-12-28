@@ -19,8 +19,24 @@ body {
     padding: 2rem;
     flex-direction:column;
     align-items: center;
-    gap:1.25rem;
+    gap:0.5rem;
 }
+
+#shake {
+  font: inherit;
+  color: #ffffff;
+  background: #C8102E;
+  border-radius: 10px;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  
+}
+ 
+#shake:hover {
+  transform: scale(1.05);
+  transition: transform 150ms ease;
+}
+
 
 #Sidebar{
     padding: 10px;
