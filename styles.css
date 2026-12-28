@@ -2,6 +2,7 @@ body {
     background-image: url("background.jpg");
     background-size: cover;
     font-family: 'Pixelify Sans', sans-serif;
+    margin: 0;
 }
 
 .topbar{
@@ -11,6 +12,14 @@ body {
     background-color: rgba(255, 255, 255, 0.5);
     border-radius: 10px;
     color:#FFFFFF;
+}
+
+.globe-card {
+    display: flex;
+    padding: 2rem;
+    flex-direction:column;
+    align-items: center;
+    gap:1.25rem;
 }
 
 #Sidebar{
