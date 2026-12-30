@@ -140,6 +140,8 @@ button.addEventListener("click", () => {
 
 });
 
+//audio player
+
 const music = document.getElementById('music');
 const toggle = document.getElementById('toggle');
 
