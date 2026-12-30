@@ -139,3 +139,16 @@ button.addEventListener("click", () => {
   message.textContent = messages[pick];
 
 });
+
+const music = document.getElementById('music');
+const toggle = document.getElementById('toggle');
+
+toggle.addEventListener('click', () => {
+  if (music.paused) {
+    music.play();
+    toggle.textContent = '⏸';
+  } else {
+    music.pause();
+    toggle.textContent = '▶';
+  }
+});
