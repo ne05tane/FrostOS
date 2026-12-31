@@ -63,7 +63,13 @@ const CMD = {
 };
 
 function execute(input) {
-    print(`guest@frost:${cwd === '/' ? '~' : cwd}$ ${input}`);
+
+    const line = document.createElement('div');
+    line.className = 'cmd';
+    line.textContent = `guest@frost:${cwd === '/' ? '~' : cwd}$ ${input}`;
+    resultsCont.appendChild(line);
+    resultsCont.scrollTop = resultsCont.scrollHeight;
+    
     if (!input.trim()) return;
 
     history.push(input);
