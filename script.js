@@ -144,7 +144,7 @@ button.addEventListener("click", () => {
 
 const music = document.getElementById('music');
 const toggle = document.getElementById('toggle');
-const volume = document.getElementBYId('volume');
+const volume = document.getElementById('volume');
 
 toggle.addEventListener('click', () => {
   if (music.paused) {
