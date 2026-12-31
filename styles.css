@@ -133,8 +133,8 @@ body {
 .bell {
     position: absolute;
     right: 5px;
-    top: 10px;
-    width: 200px;
+    top: 50px;
+    width: 150px;
 }
 
 
@@ -197,6 +197,6 @@ body {
 
 #volume {
   width: 60px;
-  accent-color: #Cf9208;
+  accent-color: #C8102E;
   cursor: pointer;
 }
